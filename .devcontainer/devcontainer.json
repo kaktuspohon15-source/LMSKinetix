@@ -1,0 +1,14 @@
+{
+  "name": "Rust Dev Environment",
+  "image": "mcr.microsoft.com/devcontainers/rust:1",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "rust-lang.rust-analyzer", // Ekstensi wajib yang bikin "berisik" pas ada error
+        "tamasfe.even-better-toml", // Biar file Cargo.toml ada auto-complete dan error checking
+        "vadimcn.vscode-lldb"        // Untuk debugging (nge-break kode, cek isi variabel)
+      ]
+    }
+  },
+  "postCreateCommand": "cargo --version"
+}
